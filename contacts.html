@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — рекламное агентство «Маяк»</title>
+  <meta name="description" content="Контакты агентства «Маяк»: телефон, почта, адрес, режим работы и форма заявки на проект.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Маяк<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Меню</button>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="cases.html">Кейсы</a>
+        <a href="about.html">О агентстве</a>
+        <a href="contacts.html" aria-current="page">Контакты</a>
+        <a class="btn btn-sm" href="#form">Обсудить проект</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a><span>/</span>Контакты
+      </nav>
+      <h1>Контакты</h1>
+      <p class="lead">Позвоните или оставьте заявку — ответим в течение рабочего дня.</p>
+
+      <div class="contacts-grid">
+        <section class="card">
+          <h2>Как связаться</h2>
+          <p><b>Телефон:</b> <a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+          <p><b>Почта:</b> <a href="mailto:hello@mayak-agency.ru">hello@mayak-agency.ru</a></p>
+          <p><b>Адрес:</b> г. Москва, ул. Примерная, 12, офис 4</p>
+          <p><b>Режим работы:</b> Пн–Пт, 9:00–19:00</p>
+          <p class="muted">Ответ на заявку — в течение рабочего дня.</p>
+        </section>
+
+        <section class="card" id="form">
+          <h2>Заявка на проект</h2>
+          <form class="form" id="lead-form" novalidate>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="error" data-error-for="name"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              <p class="error" data-error-for="phone"></p>
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email">
+              <p class="error" data-error-for="email"></p>
+            </div>
+            <div class="field">
+              <label for="service">Услуга</label>
+              <select id="service" name="service">
+                <option value="">Выберите направление</option>
+                <option>Стратегия и исследование</option>
+                <option>Креатив и производство</option>
+                <option>Медиапланирование</option>
+                <option>Аналитика</option>
+                <option>Сопровождение</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Задача</label>
+              <textarea id="message" name="message" rows="4" placeholder="Коротко о проекте и сроках"></textarea>
+            </div>
+            <label class="check">
+              <input id="consent" name="consent" type="checkbox" required>
+              <span>Согласен на обработку персональных данных</span>
+            </label>
+            <p class="error" data-error-for="consent"></p>
+            <button class="btn" type="submit">Отправить заявку</button>
+            <p class="success" id="formSuccess" hidden>Заявка отправлена. Мы свяжемся с вами в течение рабочего дня.</p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="logo logo-light" href="index.html">Маяк<span>.</span></a>
+        <p class="muted">Рекламное агентство полного цикла. Работаем с 2026 года.</p>
+      </div>
+      <div>
+        <p class="footer-title">Связаться</p>
+        <p><a href="tel:+79990000000">+7 (999) 000-00-00</a></p>
+        <p><a href="mailto:hello@mayak-agency.ru">hello@mayak-agency.ru</a></p>
+        <p class="muted">Пн–Пт, 9:00–19:00</p>
+      </div>
+      <div>
+        <p class="footer-title">Разделы</p>
+        <p><a href="services.html">Услуги</a></p>
+        <p><a href="cases.html">Кейсы</a></p>
+        <p><a href="about.html">О агентстве</a></p>
+        <p><a href="contacts.html">Контакты</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p class="muted">© 2026 Рекламное агентство «Маяк»</p>
+      <p class="muted">Москва · работаем по всей России</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
